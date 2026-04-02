@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -21,294 +22,295 @@
     --radius: 14px;
   }
 
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0a0f0a;
-      --surface: #111a11;
-      --border: #1e2e1e;
-      --text: #eef2ee;
-      --muted: #556655;
-      --accent: #39e75f;
-      --accent2: #f5a623;
-      --accent-nrl-dim: rgba(57, 231, 95, 0.08);
-      --accent-afl-dim: rgba(245, 166, 35, 0.08);
-    }
-  }
+@media (prefers-color-scheme: dark) {
+:root {
+–bg: #0a0f0a;
+–surface: #111a11;
+–border: #1e2e1e;
+–text: #eef2ee;
+–muted: #556655;
+–accent: #39e75f;
+–accent2: #f5a623;
+–accent-nrl-dim: rgba(57, 231, 95, 0.08);
+–accent-afl-dim: rgba(245, 166, 35, 0.08);
+}
+}
 
-  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+- { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'DM Mono', monospace;
-    min-height: 100vh;
-    padding-bottom: 48px;
-  }
+body {
+background: var(–bg);
+color: var(–text);
+font-family: ‘DM Mono’, monospace;
+min-height: 100vh;
+padding-bottom: 48px;
+}
 
-  .header {
-    padding: 56px 24px 28px;
-    position: relative;
-    overflow: hidden;
-    border-bottom: 1px solid var(--border);
-  }
+.header {
+padding: 56px 24px 28px;
+position: relative;
+overflow: hidden;
+border-bottom: 1px solid var(–border);
+}
 
-  .ball-wrap {
-    position: absolute;
-    right: 12px;
-    top: 36px;
-    width: 110px;
-    height: 80px;
-  }
-  .ball-wrap img {
-    position: absolute;
-    width: 72px;
-    height: 72px;
-    object-fit: contain;
-    filter: drop-shadow(0 3px 6px rgba(0,0,0,0.2));
-  }
-  .ball-wrap img:first-child {
-    right: 0;
-    top: 0;
-    opacity: 0.75;
-    transform: rotate(15deg);
-  }
-  .ball-wrap img:last-child {
-    right: 44px;
-    top: 8px;
-    opacity: 0.75;
-    transform: rotate(-10deg);
-  }
+.ball-wrap {
+position: absolute;
+right: 12px;
+top: 36px;
+width: 110px;
+height: 80px;
+}
+.ball-wrap img {
+position: absolute;
+width: 72px;
+height: 72px;
+object-fit: contain;
+filter: drop-shadow(0 3px 6px rgba(0,0,0,0.2));
+}
+.ball-wrap img:first-child {
+right: 0;
+top: 0;
+opacity: 0.75;
+transform: rotate(15deg);
+}
+.ball-wrap img:last-child {
+right: 44px;
+top: 8px;
+opacity: 0.75;
+transform: rotate(-10deg);
+}
 
-  .week-label {
-    font-size: 11px;
-    color: var(--accent);
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    margin-bottom: 6px;
-  }
+.week-label {
+font-size: 11px;
+color: var(–accent);
+letter-spacing: 0.18em;
+text-transform: uppercase;
+margin-bottom: 6px;
+}
 
-  .title {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: 44px;
-    font-weight: 800;
-    line-height: 1;
-    text-transform: uppercase;
-    letter-spacing: 0.02em;
-    color: var(--text);
-  }
+.title {
+font-family: ‘Barlow Condensed’, sans-serif;
+font-size: 44px;
+font-weight: 800;
+line-height: 1;
+text-transform: uppercase;
+letter-spacing: 0.02em;
+color: var(–text);
+}
 
-  .title span { color: var(--accent); }
+.title span { color: var(–accent); }
 
-  .progress-row {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-top: 20px;
-  }
+.progress-row {
+display: flex;
+align-items: center;
+gap: 12px;
+margin-top: 20px;
+}
 
-  .progress-bar-wrap {
-    flex: 1;
-    height: 3px;
-    background: var(--border);
-    border-radius: 2px;
-    overflow: hidden;
-  }
+.progress-bar-wrap {
+flex: 1;
+height: 3px;
+background: var(–border);
+border-radius: 2px;
+overflow: hidden;
+}
 
-  .progress-bar {
-    height: 100%;
-    background: var(--accent);
-    border-radius: 2px;
-    transition: width 0.4s cubic-bezier(0.4,0,0.2,1);
-    width: 0%;
-  }
+.progress-bar {
+height: 100%;
+background: var(–accent);
+border-radius: 2px;
+transition: width 0.4s cubic-bezier(0.4,0,0.2,1);
+width: 0%;
+}
 
-  .progress-text {
-    font-size: 11px;
-    color: var(--muted);
-    min-width: 40px;
-    text-align: right;
-  }
+.progress-text {
+font-size: 11px;
+color: var(–muted);
+min-width: 40px;
+text-align: right;
+}
 
-  .section {
-    padding: 28px 24px 0;
-  }
+.section {
+padding: 28px 24px 0;
+}
 
-  .section-label {
-    font-size: 10px;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    margin-bottom: 12px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 500;
-  }
+.section-label {
+font-size: 10px;
+letter-spacing: 0.2em;
+text-transform: uppercase;
+margin-bottom: 12px;
+display: flex;
+align-items: center;
+gap: 8px;
+font-weight: 500;
+}
 
-  .section-label.nrl { color: var(--accent); }
-  .section-label.afl { color: var(--accent2); }
+.section-label.nrl { color: var(–accent); }
+.section-label.afl { color: var(–accent2); }
 
-  .section-label::after {
-    content: '';
-    flex: 1;
-    height: 1px;
-    background: var(--border);
-  }
+.section-label::after {
+content: ‘’;
+flex: 1;
+height: 1px;
+background: var(–border);
+}
 
-  .task-list {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
+.task-list {
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
 
-  .task {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 18px 16px;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    -webkit-user-select: none;
-    user-select: none;
-  }
+.task {
+display: flex;
+align-items: center;
+gap: 14px;
+background: var(–surface);
+border: 1px solid var(–border);
+border-radius: var(–radius);
+padding: 18px 16px;
+cursor: pointer;
+transition: all 0.2s ease;
+-webkit-user-select: none;
+user-select: none;
+}
 
-  .task:active { transform: scale(0.97); }
+.task:active { transform: scale(0.97); }
 
-  .task.nrl-task.done {
-    background: var(--accent-nrl-dim);
-    border-color: rgba(26, 122, 53, 0.25);
-  }
+.task.nrl-task.done {
+background: var(–accent-nrl-dim);
+border-color: rgba(26, 122, 53, 0.25);
+}
 
-  .task.afl-task.done {
-    background: var(--accent-afl-dim);
-    border-color: rgba(184, 92, 0, 0.25);
-  }
+.task.afl-task.done {
+background: var(–accent-afl-dim);
+border-color: rgba(184, 92, 0, 0.25);
+}
 
-  @media (prefers-color-scheme: dark) {
-    .task.nrl-task.done { border-color: rgba(57, 231, 95, 0.2); }
-    .task.afl-task.done { border-color: rgba(245, 166, 35, 0.2); }
-  }
+@media (prefers-color-scheme: dark) {
+.task.nrl-task.done { border-color: rgba(57, 231, 95, 0.2); }
+.task.afl-task.done { border-color: rgba(245, 166, 35, 0.2); }
+}
 
-  .checkbox {
-    width: 24px;
-    height: 24px;
-    border: 1.5px solid var(--border);
-    border-radius: 50%;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.2s ease;
-  }
+.checkbox {
+width: 24px;
+height: 24px;
+border: 1.5px solid var(–border);
+border-radius: 50%;
+flex-shrink: 0;
+display: flex;
+align-items: center;
+justify-content: center;
+transition: all 0.2s ease;
+}
 
-  .nrl-task.done .checkbox {
-    background: var(--accent);
-    border-color: var(--accent);
-  }
+.nrl-task.done .checkbox {
+background: var(–accent);
+border-color: var(–accent);
+}
 
-  .afl-task.done .checkbox {
-    background: var(--accent2);
-    border-color: var(--accent2);
-  }
+.afl-task.done .checkbox {
+background: var(–accent2);
+border-color: var(–accent2);
+}
 
-  .checkmark {
-    opacity: 0;
-    transform: scale(0);
-    transition: all 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
-  }
+.checkmark {
+opacity: 0;
+transform: scale(0);
+transition: all 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
 
-  .task.done .checkmark { opacity: 1; transform: scale(1); }
+.task.done .checkmark { opacity: 1; transform: scale(1); }
 
-  .task-info { flex: 1; }
+.task-info { flex: 1; }
 
-  .task-name {
-    font-size: 15px;
-    font-weight: 500;
-    color: var(--text);
-    transition: color 0.2s;
-  }
+.task-name {
+font-size: 15px;
+font-weight: 500;
+color: var(–text);
+transition: color 0.2s;
+}
 
-  .task.done .task-name {
-    color: var(--muted);
-    text-decoration: line-through;
-  }
+.task.done .task-name {
+color: var(–muted);
+text-decoration: line-through;
+}
 
-  .task-sub {
-    font-size: 10px;
-    color: var(--muted);
-    margin-top: 3px;
-    letter-spacing: 0.05em;
-  }
+.task-sub {
+font-size: 10px;
+color: var(–muted);
+margin-top: 3px;
+letter-spacing: 0.05em;
+}
 
-  .task-open {
-    padding: 4px 8px;
-    border-left: 1px solid var(--border);
-    margin-left: 4px;
-    flex-shrink: 0;
-  }
+.task-open {
+padding: 4px 8px;
+border-left: 1px solid var(–border);
+margin-left: 4px;
+flex-shrink: 0;
+}
 
-  .open-icon {
-    font-size: 18px;
-    color: var(--muted);
-    opacity: 0.6;
-  }
+.open-icon {
+font-size: 18px;
+color: var(–muted);
+opacity: 0.6;
+}
 
-  .task.done .open-icon { opacity: 0.2; }
+.task.done .open-icon { opacity: 0.2; }
 
-  .reset-wrap { padding: 32px 24px 0; }
+.reset-wrap { padding: 32px 24px 0; }
 
-  .reset-btn {
-    width: 100%;
-    background: transparent;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    color: var(--muted);
-    font-family: 'DM Mono', monospace;
-    font-size: 12px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    padding: 16px;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-  }
+.reset-btn {
+width: 100%;
+background: transparent;
+border: 1px solid var(–border);
+border-radius: var(–radius);
+color: var(–muted);
+font-family: ‘DM Mono’, monospace;
+font-size: 12px;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+padding: 16px;
+cursor: pointer;
+transition: all 0.2s ease;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+}
 
-  .reset-btn:active {
-    background: rgba(255,60,60,0.08);
-    border-color: rgba(255,60,60,0.25);
-    color: #cc3333;
-  }
+.reset-btn:active {
+background: rgba(255,60,60,0.08);
+border-color: rgba(255,60,60,0.25);
+color: #cc3333;
+}
 
-  .divider {
-    height: 1px;
-    background: var(--border);
-    margin: 28px 24px 0;
-  }
+.divider {
+height: 1px;
+background: var(–border);
+margin: 28px 24px 0;
+}
 
-  .done-banner {
-    display: none;
-    margin: 24px 24px 0;
-    background: var(--accent-nrl-dim);
-    border: 1px solid rgba(26,122,53,0.2);
-    border-radius: var(--radius);
-    padding: 16px;
-    text-align: center;
-    font-size: 13px;
-    color: var(--accent);
-    letter-spacing: 0.05em;
-  }
+.done-banner {
+display: none;
+margin: 24px 24px 0;
+background: var(–accent-nrl-dim);
+border: 1px solid rgba(26,122,53,0.2);
+border-radius: var(–radius);
+padding: 16px;
+text-align: center;
+font-size: 13px;
+color: var(–accent);
+letter-spacing: 0.05em;
+}
 
-  @media (prefers-color-scheme: dark) {
-    .done-banner { border-color: rgba(57,231,95,0.25); }
-  }
+@media (prefers-color-scheme: dark) {
+.done-banner { border-color: rgba(57,231,95,0.25); }
+}
 
-  .done-banner.show { display: block; }
+.done-banner.show { display: block; }
 </style>
+
 </head>
 <body>
 
@@ -328,69 +330,72 @@
 </div>
 
 <!-- NRL -->
+
 <div class="section">
   <div class="section-label nrl">NRL</div>
   <div class="task-list">
 
-    <div class="task nrl-task" onclick="handleTask(this, event)">
-      <div class="checkbox">
-        <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
-          <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div class="task-info">
-        <div class="task-name">ESPN Tipping</div>
-        <div class="task-sub">Opens app via Shortcut</div>
-      </div>
-      <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=ESPN%20Tipping')">
-        <div class="open-icon">↗</div>
-      </div>
-    </div>
+```
+<div class="task nrl-task" onclick="handleTask(this, event)">
+  <div class="checkbox">
+    <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
+      <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="task-info">
+    <div class="task-name">ESPN Tipping</div>
+    <div class="task-sub">Opens app via Shortcut</div>
+  </div>
+  <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=ESPN%20Tipping')">
+    <div class="open-icon">↗</div>
+  </div>
+</div>
 
-    <div class="task nrl-task" onclick="handleTask(this, event)">
-      <div class="checkbox">
-        <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
-          <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div class="task-info">
-        <div class="task-name">NRL App Tipping</div>
-        <div class="task-sub">Opens app via Shortcut</div>
-      </div>
-      <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=NRL%20Tipping')">
-        <div class="open-icon">↗</div>
-      </div>
-    </div>
+<div class="task nrl-task" onclick="handleTask(this, event)">
+  <div class="checkbox">
+    <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
+      <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="task-info">
+    <div class="task-name">NRL App Tipping</div>
+    <div class="task-sub">Opens app via Shortcut</div>
+  </div>
+  <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=NRL%20Tipping')">
+    <div class="open-icon">↗</div>
+  </div>
+</div>
 
-    <div class="task nrl-task" onclick="handleTask(this, event)">
-      <div class="checkbox">
-        <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
-          <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div class="task-info">
-        <div class="task-name">NRL SuperCoach</div>
-        <div class="task-sub">Opens app via Shortcut</div>
-      </div>
-      <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=SuperCoach')">
-        <div class="open-icon">↗</div>
-      </div>
-    </div>
+<div class="task nrl-task" onclick="handleTask(this, event)">
+  <div class="checkbox">
+    <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
+      <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="task-info">
+    <div class="task-name">NRL SuperCoach</div>
+    <div class="task-sub">Opens app via Shortcut</div>
+  </div>
+  <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=SuperCoach')">
+    <div class="open-icon">↗</div>
+  </div>
+</div>
 
-    <div class="task nrl-task" onclick="handleTask(this, event)">
-      <div class="checkbox">
-        <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
-          <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div class="task-info">
-        <div class="task-name">NRL Fantasy</div>
-        <div class="task-sub">Opens app via Shortcut</div>
-      </div>
-      <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=NRL%20Fantasy')">
-        <div class="open-icon">↗</div>
-      </div>
-    </div>
+<div class="task nrl-task" onclick="handleTask(this, event)">
+  <div class="checkbox">
+    <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
+      <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="task-info">
+    <div class="task-name">NRL Fantasy</div>
+    <div class="task-sub">Opens app via Shortcut</div>
+  </div>
+  <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=NRL%20Fantasy')">
+    <div class="open-icon">↗</div>
+  </div>
+</div>
+```
 
   </div>
 </div>
@@ -398,54 +403,57 @@
 <div class="divider"></div>
 
 <!-- AFL -->
+
 <div class="section">
   <div class="section-label afl">AFL</div>
   <div class="task-list">
 
-    <div class="task afl-task" onclick="handleTask(this, event)">
-      <div class="checkbox">
-        <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
-          <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div class="task-info">
-        <div class="task-name">ESPN Tipping</div>
-        <div class="task-sub">Opens app via Shortcut</div>
-      </div>
-      <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=ESPN%20Tipping')">
-        <div class="open-icon">↗</div>
-      </div>
-    </div>
+```
+<div class="task afl-task" onclick="handleTask(this, event)">
+  <div class="checkbox">
+    <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
+      <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="task-info">
+    <div class="task-name">ESPN Tipping</div>
+    <div class="task-sub">Opens app via Shortcut</div>
+  </div>
+  <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=ESPN%20Tipping')">
+    <div class="open-icon">↗</div>
+  </div>
+</div>
 
-    <div class="task afl-task" onclick="handleTask(this, event)">
-      <div class="checkbox">
-        <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
-          <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div class="task-info">
-        <div class="task-name">AFL SuperCoach</div>
-        <div class="task-sub">Opens app via Shortcut</div>
-      </div>
-      <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=SuperCoach')">
-        <div class="open-icon">↗</div>
-      </div>
-    </div>
+<div class="task afl-task" onclick="handleTask(this, event)">
+  <div class="checkbox">
+    <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
+      <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="task-info">
+    <div class="task-name">AFL SuperCoach</div>
+    <div class="task-sub">Opens app via Shortcut</div>
+  </div>
+  <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=SuperCoach')">
+    <div class="open-icon">↗</div>
+  </div>
+</div>
 
-    <div class="task afl-task" onclick="handleTask(this, event)">
-      <div class="checkbox">
-        <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
-          <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div class="task-info">
-        <div class="task-name">AFL Draft</div>
-        <div class="task-sub">Opens app via Shortcut</div>
-      </div>
-      <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=AFL%20Draft')">
-        <div class="open-icon">↗</div>
-      </div>
-    </div>
+<div class="task afl-task" onclick="handleTask(this, event)">
+  <div class="checkbox">
+    <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
+      <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="task-info">
+    <div class="task-name">AFL Draft</div>
+    <div class="task-sub">Opens app via Shortcut</div>
+  </div>
+  <div class="task-open" onclick="openApp(event, 'shortcuts://run-shortcut?name=AFL%20Draft')">
+    <div class="open-icon">↗</div>
+  </div>
+</div>
+```
 
   </div>
 </div>
@@ -465,10 +473,50 @@
 <script>
   document.getElementById('weekLabel').textContent = new Date().getFullYear();
 
+  // Get Monday midnight timestamp for current week
+  function getWeekKey() {
+    const now = new Date();
+    const day = now.getDay(); // 0=Sun, 1=Mon...
+    const diff = (day === 0) ? -6 : 1 - day; // days back to Monday
+    const monday = new Date(now);
+    monday.setDate(now.getDate() + diff);
+    monday.setHours(0, 0, 0, 0);
+    return 'sc_week_' + monday.getTime();
+  }
+
+  // Auto-reset if it's a new week
+  function checkAutoReset() {
+    const currentKey = getWeekKey();
+    const savedKey = localStorage.getItem('sc_current_week');
+    if (savedKey !== currentKey) {
+      localStorage.removeItem('sc_state');
+      localStorage.setItem('sc_current_week', currentKey);
+    }
+  }
+
+  // Save state
+  function saveState() {
+    const tasks = document.querySelectorAll('.task');
+    const state = Array.from(tasks).map(t => t.classList.contains('done'));
+    localStorage.setItem('sc_state', JSON.stringify(state));
+  }
+
+  // Load state
+  function loadState() {
+    const saved = localStorage.getItem('sc_state');
+    if (!saved) return;
+    const state = JSON.parse(saved);
+    const tasks = document.querySelectorAll('.task');
+    tasks.forEach((t, i) => {
+      if (state[i]) t.classList.add('done');
+    });
+  }
+
   function handleTask(el, e) {
     if (e.target.closest('.task-open')) return;
     el.classList.toggle('done');
     updateProgress();
+    saveState();
   }
 
   function openApp(e, url) {
@@ -476,6 +524,7 @@
     const task = e.target.closest('.task');
     task.classList.add('done');
     updateProgress();
+    saveState();
     window.open(url, '_blank');
   }
 
@@ -491,10 +540,14 @@
   function resetAll() {
     document.querySelectorAll('.task.done').forEach(t => t.classList.remove('done'));
     document.getElementById('doneBanner').classList.remove('show');
+    localStorage.removeItem('sc_state');
     updateProgress();
   }
 
+  checkAutoReset();
+  loadState();
   updateProgress();
 </script>
+
 </body>
 </html>
