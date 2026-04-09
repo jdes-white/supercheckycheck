@@ -336,7 +336,7 @@ letter-spacing: 0.05em;
   <div class="task-list">
 
 ```
-<div class="task nrl-task" onclick="handleTask(this, event)">
+<div class="task nrl-task" onclick="handleTask(this, event)" data-task="true">
   <div class="checkbox">
     <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
       <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -351,7 +351,7 @@ letter-spacing: 0.05em;
   </div>
 </div>
 
-<div class="task nrl-task" onclick="handleTask(this, event)">
+<div class="task nrl-task" onclick="handleTask(this, event)" data-task="true">
   <div class="checkbox">
     <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
       <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -366,7 +366,7 @@ letter-spacing: 0.05em;
   </div>
 </div>
 
-<div class="task nrl-task" onclick="handleTask(this, event)">
+<div class="task nrl-task" onclick="handleTask(this, event)" data-task="true">
   <div class="checkbox">
     <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
       <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -381,7 +381,7 @@ letter-spacing: 0.05em;
   </div>
 </div>
 
-<div class="task nrl-task" onclick="handleTask(this, event)">
+<div class="task nrl-task" onclick="handleTask(this, event)" data-task="true">
   <div class="checkbox">
     <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
       <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -409,7 +409,7 @@ letter-spacing: 0.05em;
   <div class="task-list">
 
 ```
-<div class="task afl-task" onclick="handleTask(this, event)">
+<div class="task afl-task" onclick="handleTask(this, event)" data-task="true">
   <div class="checkbox">
     <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
       <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -424,7 +424,7 @@ letter-spacing: 0.05em;
   </div>
 </div>
 
-<div class="task afl-task" onclick="handleTask(this, event)">
+<div class="task afl-task" onclick="handleTask(this, event)" data-task="true">
   <div class="checkbox">
     <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
       <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -439,7 +439,7 @@ letter-spacing: 0.05em;
   </div>
 </div>
 
-<div class="task afl-task" onclick="handleTask(this, event)">
+<div class="task afl-task" onclick="handleTask(this, event)" data-task="true">
   <div class="checkbox">
     <svg class="checkmark" width="12" height="9" viewBox="0 0 12 9" fill="none">
       <path d="M1 4L4.5 7.5L11 1" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -513,6 +513,7 @@ letter-spacing: 0.05em;
   }
 
   function handleTask(el, e) {
+    // Only toggle if tapping checkbox or task-info area, never the arrow
     if (e.target.closest('.task-open')) return;
     el.classList.toggle('done');
     updateProgress();
@@ -521,11 +522,8 @@ letter-spacing: 0.05em;
 
   function openApp(e, url) {
     e.stopPropagation();
-    const task = e.target.closest('.task');
-    task.classList.add('done');
-    updateProgress();
-    saveState();
-    window.open(url, '_blank');
+    e.preventDefault();
+    setTimeout(() => { window.location.href = url; }, 50);
   }
 
   function updateProgress() {
